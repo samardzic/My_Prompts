@@ -2,7 +2,7 @@
 
 ## Source Material
 
-The source document is the book **Atomic Habits by James Clear**.
+SOURCE = The source document is the book **[[BOOK NAME]]**.
 
 The original book contains detailed explanations, recurring examples, repeated arguments, and concepts that are revisited across multiple chapters.
 
