@@ -1,9 +1,11 @@
 ## Files
 - Original presentation name: none if empty
-- "Presentation Visuals content" to be used as template: none if empty
 - Output file name: if empty decide yourse based on input file or prompt in general
-- MS Template name:
-- Emails:
+- Name of Template from MS Power Point built in library: none if empty
+- Related emails: none if empty
+- "Presentation Visuals content" files that are to be used as template: none if empty
+
+
 
 <br/><br/>
 
@@ -13,40 +15,48 @@
 ## TASK
 - I'm attaching the presentation that is already existing. 
 - I need new presentation based on content from attached presentation.
+- I need new presentation based on content from `### Presentation Content`.
 
 
 ### Presentation Content 
 - Enter text here
 
 
-### Situation Description:
-- Situation is escalation of really important issue.
+### Prefered visuals to be used:
+- Pages flyin's (direction left to right) 
+- Presentation background:
 
 
-### Pages count
-- Number of pages in presentation: 10  
+### Presentation Font:
+- Presentation Font #H1:	
+- Presentation Font ##H2:	
+- Presentation Font ###H3:	
+- Presentation Font text/body.paragraph:  
+
+
+### Presentation Header:
+- Header Text: Exploring the World of Watercraft
+- Header font: 8px
   
   
-### Presentation Visuals:
+### Presentation Footer:
+- Footer Text: Company Confidential.  Copyright © 2026 Capgemini. All rights reserved.
+- Footer font: 8px
+
+
+### Presentation options
+- Number of pages in presentation: 10-15 
 - Eye candy level 6 
-
-### Audience Description:
-- Audience  is upper management. 
-
-
-### Audience expertise:
 - Audience expertise is level 7.
 
 
 ### Presentation Tone
-- No blame policy
-- Lets work together towards solution
-- Serious but moderate
 - Professional
 - Constructive
 - Collaborative
 - Solution-oriented
 - Confident without exaggeration
+- No blame policy
  
 <br/><br/>
 
@@ -57,9 +67,11 @@
 ## Parameters: 
 
 ### Files
-- "Presentation content" is what would you like to be in presentation.
-- MS Presentation name: Name of tamplete from MS Power Point library
-- Emails used to add context to the presentation
+- "Presentation Visuals content": is what would you like to be in presentation.
+	- Images that can be added in presentation
+	- Audio files... etc	
+- "MS Library Presentation name": Name of tamplete from MS Power Point built in library
+- "Related emails": Emails used to add context to the presentation
 
 ### Scale intensity Metrics:
 - Eye candy scale is from 1 to 10 (10 being the highest – most visual effects)
